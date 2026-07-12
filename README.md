@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Abhinav Kashyap</h1>
-<h3 align="center">🎓 3rd-year Computer Science student | 🧠 Aspiring Machine Learning Engineer</h3>
+<h3 align="center">🎓 4th-year Computer Science student | 🧠 Aspiring Machine Learning Engineer</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=abhinavkashyap-21&label=Profile%20views&color=0e75b6&style=flat" alt="abhinavkashyap-21" /> </p>
 
