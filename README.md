@@ -39,15 +39,6 @@
 - Matplotlib
 - Seaborn
 
-### Backend & APIs
-<p>
-<img src="https://skillicons.dev/icons?i=fastapi,flask" />
-</p>
-
-### Database
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,sqlite" />
-</p>
 
 ### Tools
 <p>
