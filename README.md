@@ -104,7 +104,7 @@ Content-based movie recommendation system using NLP, CountVectorizer, and Cosine
 <img src="https://skillicons.dev/icons?i=github"/>
 </a>
 
-<a href="https://linkedin.com/in/YOUR-LINKEDIN">
+<a href="https://www.linkedin.com/in/abhinav-kashyap-273a00249/">
 <img src="https://skillicons.dev/icons?i=linkedin"/>
 </a>
 
@@ -117,29 +117,7 @@ Content-based movie recommendation system using NLP, CountVectorizer, and Cosine
 </a>
 </p>
 
----
 
-## 💡 Current Focus
-
-```python
-class Abhinav:
-    def __init__(self):
-        self.interests = [
-            "Machine Learning",
-            "Deep Learning",
-            "Natural Language Processing",
-            "MLOps",
-            "Generative AI"
-        ]
-
-    def currently_working_on(self):
-        return [
-            "Movie Recommendation System",
-            "LeetCode",
-            "Machine Learning Projects",
-            "Open Source"
-        ]
-```
 
 ---
 
