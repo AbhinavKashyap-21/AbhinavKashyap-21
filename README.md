@@ -1,115 +1,109 @@
-<h1 align="center">Hi 👋, I'm Abhinav Kashyap</h1>
-<h3 align="center">Machine Learning Engineer Aspirant | AI/ML Undergraduate | Building Intelligent Applications</h3>
-
 <p align="center">
-  <a href="https://github.com/abhinavkashyap-21">
-    <img src="https://komarev.com/ghpvc/?username=abhinavkashyap-21&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
-  </a>
-</p>
-
----
-
-## 🚀 About Me
-
-- 🎓 B.Tech Computer Science (AI & ML)
-- 🤖 Aspiring Machine Learning Engineer
-- 📍 India
-- 🌱 Currently learning **Machine Learning, NLP, Deep Learning & MLOps**
-- 💻 Solving **LeetCode** regularly
-- 📚 Building end-to-end AI & Machine Learning projects
-- 🎯 Goal: Become an ML Engineer in 2027
-
----
-
-## 🛠 Tech Stack
-
-### Languages
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,sql" />
-</p>
-
-### Machine Learning
-<p>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow" />
-</p>
-
-- Scikit-Learn
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-
-
-### Tools
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker,jupyter" />
-</p>
-
----
-
-## 📌 Featured Projects
-
-### 🎬 Movie Recommendation System
-Content-based movie recommendation system using NLP, CountVectorizer, and Cosine Similarity.
-
-**Tech Stack:** Python • Pandas • Scikit-Learn • NLP
-
----
-
-### 📈 More AI Projects Coming Soon
-
-- RAG Chatbot
-- Resume Analyzer
-- Customer Churn Prediction
-- House Price Prediction
-- Sentiment Analysis
-- MLOps Deployment Projects
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=abhinavkashyap-21&show_icons=true&theme=tokyonight"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhinavkashyap-21&layout=compact&theme=tokyonight"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg" />
+  <img alt="ABHINAV GitHub Profile Header" src="profile/cards/header-dark.svg" width="100%" />
+</picture>
 </p>
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=abhinavkashyap-21&theme=tokyonight"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg" />
+  <img alt="About Abhinav Kashyap git log" src="profile/cards/about-dark.svg" width="100%" />
+</picture>
 </p>
-
----
-
-## 🏆 GitHub Trophies
 
 <p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=abhinavkashyap-21&theme=algolia&margin-w=15&margin-h=15"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg" />
+  <img alt="Tech Stack &amp; Tools" src="profile/cards/stack-dark.svg" width="100%" />
+</picture>
 </p>
 
----
-
-## 🌐 Connect with Me
-
-<p align="left">
-<a href="https://github.com/abhinavkashyap-21">
-<img src="https://skillicons.dev/icons?i=github"/>
-</a>
-
-<a href="https://www.linkedin.com/in/abhinav-kashyap-273a00249/">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
-
-<a href="mailto:abhinavk2155@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail"/>
-</a>
-
-<a href="https://x.com/abhinav_2155">
-<img src="https://skillicons.dev/icons?i=twitter"/>
-</a>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg" />
+  <img alt="GitHub Stats" src="profile/cards/stats-dark.svg" width="49%" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg" />
+  <img alt="Top Languages" src="profile/cards/languages-dark.svg" width="49%" />
+</picture>
 </p>
 
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg" />
+  <img alt="Contribution Streak" src="profile/cards/streak-dark.svg" width="100%" />
+</picture>
+</p>
 
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-heading-light.svg" />
+  <img alt="Featured Projects" src="profile/cards/projects-heading-dark.svg" width="100%" />
+</picture>
+</p>
 
----
+<p align="center">
+<a href="https://github.com/AbhinavKashyap-21/nyaya-rag"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-0-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-0-light.svg" />
+  <img alt="nyaya-rag" src="profile/cards/project-0-dark.svg" width="49%" />
+</picture></a>
+<a href="https://github.com/AbhinavKashyap-21/Mult-Agent-Reasearch-"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg" />
+  <img alt="Mult-Agent-Reasearch-" src="profile/cards/project-1-dark.svg" width="49%" />
+</picture></a>
+</p>
 
-⭐ *If you like my work, consider giving a star to my repositories!*
+<p align="center">
+<a href="https://github.com/AbhinavKashyap-21/workspace-automation"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg" />
+  <img alt="workspace-automation" src="profile/cards/project-2-dark.svg" width="49%" />
+</picture></a>
+<a href="https://github.com/AbhinavKashyap-21/DSA-in-python"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg" />
+  <img alt="DSA-in-python" src="profile/cards/project-3-dark.svg" width="49%" />
+</picture></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/AbhinavKashyap-21"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-0-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-0-light.svg" />
+  <img alt="GitHub" src="profile/cards/link-0-dark.svg" width="23%" />
+</picture></a>
+<a href="https://www.linkedin.com/in/abhinav-kashyap-273a00249/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg" />
+  <img alt="LinkedIn" src="profile/cards/link-1-dark.svg" width="23%" />
+</picture></a>
+<a href="https://x.com/abhinav_2155"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-2-light.svg" />
+  <img alt="X / Twitter" src="profile/cards/link-2-dark.svg" width="23%" />
+</picture></a>
+<a href="mailto:abhinavk2155@gmail.com"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg" />
+  <img alt="Email" src="profile/cards/link-3-dark.svg" width="23%" />
+</picture></a>
+</p>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg" />
+  <img alt="git push origin main — Everything up-to-date" src="profile/cards/footer-dark.svg" width="100%" />
+</picture>
+</p>
