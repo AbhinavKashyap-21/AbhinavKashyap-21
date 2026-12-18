@@ -36,7 +36,7 @@
     
     
       <rect class="blk" x="52" y="254" width="48" height="14" rx="4" fill="#24100F" style="animation-delay:0.00s"/><rect class="blk" x="52" y="236" width="48" height="14" rx="4" fill="#24100F" style="animation-delay:0.05s"/><rect class="blk" x="52" y="218" width="48" height="14" rx="4" fill="#5A0D12" style="animation-delay:0.10s"/><rect class="blk" x="52" y="200" width="48" height="14" rx="4" fill="#5A0D12" style="animation-delay:0.15s"/><rect class="blk" x="52" y="182" width="48" height="14" rx="4" fill="#9A1218" style="animation-delay:0.20s"/><rect class="blk" x="52" y="164" width="48" height="14" rx="4" fill="#9A1218" style="animation-delay:0.25s"/><rect class="blk" x="52" y="146" width="48" height="14" rx="4" fill="#E1141A" style="animation-delay:0.30s"/><rect class="blk" x="52" y="128" width="48" height="14" rx="4" fill="#E1141A" style="animation-delay:0.35s"/><rect class="blk" x="52" y="110" width="48" height="14" rx="4" fill="#FF5A5E" style="animation-delay:0.40s"/><rect class="blk" x="52" y="92" width="48" height="14" rx="4" fill="#FF5A5E" style="animation-delay:0.45s"/>
-      <text x="76" y="82" text-anchor="middle" font-size="16" font-weight="700" fill="#FBF3EC">133</text>
+      <text x="76" y="82" text-anchor="middle" font-size="16" font-weight="700" fill="#FBF3EC">131</text>
       <text x="76" y="298" text-anchor="middle" font-size="13" fill="#A98F8B">Commits</text>
     
       <rect class="blk" x="168" y="254" width="48" height="14" rx="4" fill="#24100F" style="animation-delay:0.14s"/>
