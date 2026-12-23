@@ -46,7 +46,7 @@ B.Tech CSE (AI & ML)
 </tr>
 </table>
 
-Full test results and their limits: [Invoice Desk](https://github.com/AbhinavKashyap-21/invoice-exception-desk#results-2026-12-22), [Deskhand](https://github.com/AbhinavKashyap-21/desk-hand#evaluation), [Grid Demand](https://github.com/AbhinavKashyap-21/grid-demand-platform#how-well-it-works), [Nyaya-RAG](https://github.com/AbhinavKashyap-21/nyaya-rag#search-accuracy). The invoices and tickets are synthetic.
+Full test results and their limits: [Invoice Desk](https://github.com/AbhinavKashyap-21/invoice-exception-desk#results-2026-12-22), [Deskhand](https://github.com/AbhinavKashyap-21/desk-hand#evaluation), [Grid Demand](https://github.com/AbhinavKashyap-21/grid-demand-platform#how-well-it-works), [Nyaya-RAG](https://github.com/AbhinavKashyap-21/nyaya-rag#how-good-is-the-search). The invoices and tickets are synthetic.
 
 ## How I work
 
