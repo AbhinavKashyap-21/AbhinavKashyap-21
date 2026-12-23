@@ -21,13 +21,13 @@ B.Tech CSE (AI & ML)
 <a href="https://invoice-exception-desk.onrender.com"><img src="profile/shots/invoice-desk.jpg" alt="Invoice Exception Desk: an invoice held because its bank account is not the one on record"></a>
 <h3>Invoice Exception Desk</h3>
 <p>Reads supplier invoices, checks them against the ERP and approves the clean ones. The rest go to a person with the reason. None of the 40 problem invoices in the held-out test got through.</p>
-<p><a href="https://invoice-exception-desk.onrender.com">Live demo</a> · <a href="https://github.com/AbhinavKashyap-21/invoice-exception-desk">Code</a> · <a href="https://github.com/AbhinavKashyap-21/invoice-exception-desk/blob/main/docs/SYSTEM_DESIGN.md">System design</a></p>
+<p><a href="https://invoice-exception-desk.onrender.com">Live demo</a> · <a href="https://github.com/AbhinavKashyap-21/invoice-exception-desk">Code</a> · <a href="https://github.com/AbhinavKashyap-21/invoice-exception-desk/blob/main/docs/SYSTEM_DESIGN.md">System design</a> · <a href="https://abhinav-portfolio-henna.vercel.app/crafts/invoice-desk.mp4">22-second video</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/AbhinavKashyap-21/desk-hand"><img src="profile/shots/deskhand.jpg" alt="Deskhand: a support ticket with a proposed 14 dollar refund waiting for approval"></a>
 <h3>Deskhand</h3>
 <p>An agent for support tickets. It looks up the order and the policies, then proposes one action, such as a refund. Rules check it and a person approves it. No wrong payouts across all 50 test tickets.</p>
-<p><a href="https://github.com/AbhinavKashyap-21/desk-hand">Code</a> · <a href="https://github.com/AbhinavKashyap-21/desk-hand#design-decisions">Design decisions</a></p>
+<p><a href="https://github.com/AbhinavKashyap-21/desk-hand">Code</a> · <a href="https://github.com/AbhinavKashyap-21/desk-hand#design-decisions">Design decisions</a> · <a href="https://abhinav-portfolio-henna.vercel.app/crafts/deskhand.mp4">21-second video</a></p>
 </td>
 </tr>
 <tr>
@@ -35,7 +35,7 @@ B.Tech CSE (AI & ML)
 <a href="https://grid-demand.streamlit.app"><img src="profile/shots/grid-demand.jpg" alt="Grid Demand Platform: hourly demand forecast for the PJM region with its 80% range and peak hour"></a>
 <h3>Grid Demand Platform</h3>
 <p>Forecasts the next day's electricity demand for five US grid regions on Databricks. An assistant answers questions about the data, and code checks the numbers in each answer before it is shown.</p>
-<p><a href="https://grid-demand.streamlit.app">Live demo</a> · <a href="https://github.com/AbhinavKashyap-21/grid-demand-platform">Code</a></p>
+<p><a href="https://grid-demand.streamlit.app">Live demo</a> · <a href="https://github.com/AbhinavKashyap-21/grid-demand-platform">Code</a> · <a href="https://abhinav-portfolio-henna.vercel.app/crafts/grid-demand.mp4">21-second video</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://nyaya-rag.vercel.app"><img src="profile/shots/nyaya-rag.jpg" alt="Nyaya-RAG: sections of Indian law found for a question about arrest without a warrant"></a>
@@ -65,5 +65,5 @@ Full test results and their limits: [Invoice Desk](https://github.com/AbhinavKas
 
 ## Smaller tools
 
-- [LLM Monitoring](https://github.com/AbhinavKashyap-21/LLM-Monitoring) shows the cost, latency and outcome of every LLM run on top of Langfuse, and sends alerts.
+- [LLM Monitoring](https://github.com/AbhinavKashyap-21/LLM-Monitoring) shows the cost, latency and outcome of every LLM run on top of Langfuse, and sends alerts. [22-second video](https://abhinav-portfolio-henna.vercel.app/crafts/llm-monitoring.mp4)
 - [Workspace Automation](https://github.com/AbhinavKashyap-21/workspace-automation) runs a script on a Windows laptop from your phone, then locks the laptop.
