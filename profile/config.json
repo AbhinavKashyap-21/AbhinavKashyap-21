@@ -1,94 +1,11 @@
 {
-  "username": "AbhinavKashyap-21",
-  "shortName": "ABHINAV",
-  "role": "B.Tech CSE (AI & ML) · Building Agentic AI & RAG Systems",
-  "location": "India",
-  "commits": [
-    {
-      "message": "shipping Nyaya-RAG: citation-grounded Indian legal research workbench",
-      "date": "today"
-    },
-    {
-      "message": "optimizing hybrid RRF + FTS5 retrieval & entailment verification",
-      "date": "this week"
-    },
-    {
-      "message": "building multi-agent research & workspace automation pipelines",
-      "date": "last month"
-    },
-    {
-      "message": "init: B.Tech CSE (AI & ML) & DSA in Python",
-      "date": "2024"
-    }
-  ],
-  "stack": [
-    { "name": "Python", "slug": "python" },
-    { "name": "FastAPI", "slug": "fastapi" },
-    { "name": "TypeScript", "slug": "typescript" },
-    { "name": "React", "slug": "react" },
-    { "name": "PyTorch", "slug": "pytorch" },
-    { "name": "TensorFlow", "slug": "tensorflow" },
-    { "name": "Scikit-Learn", "slug": "scikitlearn" },
-    { "name": "Docker", "slug": "docker" },
-    { "name": "SQLite", "slug": "sqlite" },
-    { "name": "Tailwind", "slug": "tailwindcss" },
-    { "name": "Vite", "slug": "vite" },
-    { "name": "Git", "slug": "git" },
-    { "name": "Linux", "slug": "linux" },
-    { "name": "Jupyter", "slug": "jupyter" },
-    { "name": "NumPy", "slug": "numpy" },
-    { "name": "Pandas", "slug": "pandas" }
-  ],
-  "projects": [
-    {
-      "name": "nyaya-rag",
-      "url": "https://github.com/AbhinavKashyap-21/nyaya-rag",
-      "description": "Citation-grounded Indian case law & statute research agent with fail-closed entailment.",
-      "language": "Python",
-      "tags": ["RAG", "FastAPI", "Legal-AI"]
-    },
-    {
-      "name": "Mult-Agent-Reasearch-",
-      "url": "https://github.com/AbhinavKashyap-21/Mult-Agent-Reasearch-",
-      "description": "Multi-agent research orchestration and automated synthesis pipeline.",
-      "language": "Python",
-      "tags": ["Agents", "LLM", "Research"]
-    },
-    {
-      "name": "workspace-automation",
-      "url": "https://github.com/AbhinavKashyap-21/workspace-automation",
-      "description": "Developer productivity and workspace automation scripts in Python.",
-      "language": "Python",
-      "tags": ["Automation", "CLI", "Python"]
-    },
-    {
-      "name": "DSA-in-python",
-      "url": "https://github.com/AbhinavKashyap-21/DSA-in-python",
-      "description": "Data structures and algorithms implementations for competitive & interview prep.",
-      "language": "Python",
-      "tags": ["DSA", "Algorithms", "LeetCode"]
-    }
-  ],
-  "links": [
-    {
-      "label": "GitHub",
-      "slug": "github",
-      "url": "https://github.com/AbhinavKashyap-21"
-    },
-    {
-      "label": "LinkedIn",
-      "slug": "linkedin",
-      "url": "https://www.linkedin.com/in/abhinav-kashyap-273a00249/"
-    },
-    {
-      "label": "X / Twitter",
-      "slug": "x",
-      "url": "https://x.com/abhinav_2155"
-    },
-    {
-      "label": "Email",
-      "slug": "gmail",
-      "url": "mailto:abhinavk2155@gmail.com"
-    }
+  "name": "Abhinav Kashyap",
+  "role": "AI Engineer",
+  "caption": ["Held-out test results, December 2026.", "One square per test case.", "Filled is right, outlined is a miss."],
+  "tests": [
+    { "name": "Invoice Desk", "right": 67, "total": 70, "unit": "invoices" },
+    { "name": "Deskhand", "right": 19, "total": 20, "unit": "support tickets" },
+    { "name": "Grid Demand", "right": 14, "total": 16, "unit": "data questions" },
+    { "name": "Nyaya-RAG", "right": 73, "total": 100, "unit": "legal questions, right section in the first five" }
   ]
 }
