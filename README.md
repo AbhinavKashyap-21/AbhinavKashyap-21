@@ -5,9 +5,11 @@
 </picture>
 </p>
 
-I build AI systems for work where a wrong answer costs something: paying an invoice, refunding a customer, quoting the law. The model reads and proposes. Tested code decides, and a person approves what matters.
+I'm an AI Engineer at [Neurvyn](https://neurvyn.in/) in Pune, India. I build AI agents and RAG search, along with the tests that show where they fail.
 
-AI Engineer at [Neurvyn](https://neurvyn.in/) in Pune, India. B.Tech CSE (AI & ML).
+I like work where a wrong answer costs something: paying an invoice, refunding a customer, quoting the law. The model reads and proposes, tested code decides, and a person approves what matters.
+
+B.Tech CSE (AI & ML)
 
 **[LinkedIn](https://www.linkedin.com/in/abhinav-kashyap-273a00249/)** · **[X](https://x.com/abhinav_2155)** · **[Email](mailto:abhinavk2155@gmail.com)**
 
