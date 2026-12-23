@@ -53,13 +53,13 @@ Full test results and their limits: [Invoice Desk](https://github.com/AbhinavKas
 - **A crash can't pay twice.** I stopped its worker at each of seven steps and killed others at random. Nothing was lost or posted twice. [Crash tests](https://github.com/AbhinavKashyap-21/invoice-exception-desk#safe-to-kill)
 - **If a test is too easy, I rewrite it.** A keyword baseline scored 90% on my first Deskhand test set. I reworded 18 tickets to sound like real customers and it dropped to 62%. The agent scores 96%. [Evaluation](https://github.com/AbhinavKashyap-21/desk-hand#evaluation)
 
-## Stack
+## Skills
 
-- **Models:** Gemini, Claude, Ollama, Databricks model serving, Google ADK, Langfuse
-- **Search:** ChromaDB, FastEmbed, SQLite FTS5
-- **Apps:** Python, FastAPI, TypeScript, React, Streamlit
-- **Data and forecasting:** Databricks, DuckDB, pandas, scikit-learn
-- **Shipping:** Docker, GitHub Actions, pytest, Render, Vercel
+- **Language models and agents:** Gemini, Claude, Ollama, Databricks model serving, Google ADK, Langfuse
+- **Machine learning:** PyTorch, TensorFlow, scikit-learn, NumPy, pandas, Jupyter
+- **Search and data:** ChromaDB, FastEmbed, SQLite, DuckDB, Databricks
+- **Apps:** Python, FastAPI, TypeScript, React, Tailwind, Vite, Streamlit
+- **Shipping:** Docker, GitHub Actions, pytest, Git, Linux, Render, Vercel
 
 ## Smaller tools
 
