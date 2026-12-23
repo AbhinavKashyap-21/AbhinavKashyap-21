@@ -41,7 +41,7 @@ B.Tech CSE (AI & ML)
 <a href="https://nyaya-rag.vercel.app"><img src="profile/shots/nyaya-rag.jpg" alt="Nyaya-RAG: sections of Indian law found for a question about arrest without a warrant"></a>
 <h3>Nyaya-RAG</h3>
 <p>Finds the Indian law behind an everyday question and shows it word for word, with the old criminal codes mapped to the new ones. AI answers that cite a source the search didn't find are rejected.</p>
-<p><a href="https://nyaya-rag.vercel.app">Live demo</a> · <a href="https://github.com/AbhinavKashyap-21/nyaya-rag">Code</a> · <a href="https://github.com/AbhinavKashyap-21/nyaya-rag/releases/download/demo-v1/nyaya-rag-live-demo.mp4">52-second video</a></p>
+<p><a href="https://nyaya-rag.vercel.app">Live demo</a> · <a href="https://github.com/AbhinavKashyap-21/nyaya-rag">Code</a> · <a href="https://github.com/AbhinavKashyap-21/nyaya-rag/releases/download/demo-v2/nyaya-rag-film.mp4">66-second video</a></p>
 </td>
 </tr>
 </table>
